@@ -11,7 +11,8 @@ The RSK KMS is built with smart contracts. There are two aspects to it. The Smar
  
 ## RSK KMS - Source code
 
-![RSK KMS Source Code](https://github.com/ranjancse26/RSK-KMS/blob/main/images/RSK-KMS-SourceCode.PNG)
+<img src="https://github.com/ranjancse26/RSK-KMS/blob/main/images/RSK-KMS-SourceCode.PNG" 
+data-canonical-src="https://github.com/ranjancse26/RSK-KMS/blob/main/images/RSK-KMS-SourceCode.PNG" width="210" height="380" />
 
 The RSKKMSFactory follows the factory pattern for creating the Key Management Services by the specified Tenant. A Tenant based key management isolates the sensitive keys by "Tenant".
 
@@ -30,11 +31,13 @@ Inspired by the KMS - The Key management Service provided by Azure, AWS, and oth
  
 ## RSK KMS Console App
 
-![RSK KMS Console App]( https://github.com/ranjancse26/RSK-KMS/blob/main/images/RSK-KMS-Console.PNG)
+<img src="https://github.com/ranjancse26/RSK-KMS/blob/main/images/RSK-KMS-Console.PNG" 
+data-canonical-src="https://github.com/ranjancse26/RSK-KMS/blob/main/images/RSK-KMS-Console.PNG" width="650" height="230" />
 
 ## RSK KMS Desktop App
 
- ![RSK KMS Desktop App](https://github.com/ranjancse26/RSK-KMS/blob/main/images/RSK-KMS-DesktopApp.PNG)
+<img src="https://github.com/ranjancse26/RSK-KMS/blob/main/images/RSK-KMS-DesktopApp.PNG" 
+data-canonical-src="https://github.com/ranjancse26/RSK-KMS/blob/main/images/RSK-KMS-DesktopApp.PNG" width="600" height="500" />
 
 ### Future
 
