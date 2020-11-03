@@ -36,7 +36,8 @@ Inspired by the KMS - The Key management Service provided by Azure, AWS, and oth
 
  ![RSK KMS Desktop App](https://github.com/ranjancse26/RSK-KMS/blob/main/images/RSK-KMS-DesktopApp.PNG)
 
-Future
+### Future
 
 •	The next big thing for RSK KMS is to implement the role and permission-based checks or implementing a true authorization using claims or other standard ways.
+
 •	Build a secure system like LastPass.
