@@ -11,6 +11,6 @@ The real motivation behind the development of smart contract-based KMS is to mim
 
 ## Reference
 
-[https://azure.microsoft.com/en-in/services/key-vault/](Azure Keyvault)
+https://azure.microsoft.com/en-in/services/key-vault/
 
-[https://aws.amazon.com/kms/](AWS Keyvault)
+https://aws.amazon.com/kms/
