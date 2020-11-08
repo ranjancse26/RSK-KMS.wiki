@@ -6,7 +6,7 @@ If you ever wish to create a test RBTC account, here's the process.
 
 2. Run the following command to connect to the RSK Testnet
 
-truffle develop --network rskTestnet
+truffle console --network rskTestnet
 
 Create a brand new test account as shown below.
 
