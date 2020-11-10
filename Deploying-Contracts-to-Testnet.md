@@ -38,35 +38,34 @@ Compiling your contracts...
 
 
 
-Starting migrations...
-======================
-> Network name:    'rskTestnet'
-> Network id:      31
-> Block gas limit: 0x67c280
-
+Starting migrations...      
+======================      
+> Network name:    'testnet'
+> Network id:      31       
+> Block gas limit: 0x67c280 
 
 1_initial_migration.js
 ======================
 
    Replacing 'Migrations'
    ----------------------
-   > transaction hash:    0xc89fde1281b02bda015f1abd26ef9b446e3eb5d539f79ae86fe524d139608fd9
-   > Blocks: 2            Seconds: 73
-   > contract address:    0x6B4Eb944Da278399e60898014f95ED359f141569
-   > block number:        1327354
-   > block timestamp:     1604842490
+   > transaction hash:    0x7015bbc306077eaac59b066cdbec83d4866b31454df31cc12a692caf296a1d13
+   > Blocks: 2            Seconds: 61
+   > contract address:    0x99c827619f858Eb2Da12fd0503f5188828561301
+   > block number:        1331171
+   > block timestamp:     1604970986
    > account:             0x409a039C93028C00A851054767123EBb389625A9
-   > balance:             0.098836118462362688
+   > balance:             0.097889314474126606
    > gas used:            264009
-   > gas price:           0.065164 gwei
+   > gas price:           0.071500002 gwei
    > value sent:          0 ETH
-   > total cost:          0.000017203882476 ETH
+   > total cost:          0.000018876644028018 ETH
 
 
    > Saving migration to chain.
    > Saving artifacts
    -------------------------------------
-   > Total cost:     0.000017203882476 ETH
+   > Total cost:     0.000018876644028018 ETH
 
 
 2_rsk_key_management.js
@@ -74,77 +73,77 @@ Starting migrations...
 
    Replacing 'RSKKMSFactory'
    -------------------------
-   > transaction hash:    0x028cafd2363a225f8a3fa9b4a978ca6831eff7c038d150453db0c1f5437027b1
-   > Blocks: 1            Seconds: 49
-   > contract address:    0x5d32335f94A5A48eA84Ae7B2cbc13668989d8dae
-   > block number:        1327357
-   > block timestamp:     1604842573
+   > transaction hash:    0xccc60188ca789a9286860c43ae46bd378db5ff56bcbe5af30bf37b1723494004
+   > Blocks: 1            Seconds: 65
+   > contract address:    0xdd384168bF2670FEC4589FAedd323013517fBa93
+   > block number:        1331174
+   > block timestamp:     1604971088
    > account:             0x409a039C93028C00A851054767123EBb389625A9
-   > balance:             0.098736754114422688
+   > balance:             0.097780288768576936
    > gas used:            1482812
-   > gas price:           0.065164 gwei
+   > gas price:           0.071500002 gwei
    > value sent:          0 ETH
-   > total cost:          0.000096625961168 ETH
+   > total cost:          0.000106021060965624 ETH
 
 
    > Saving migration to chain.
    > Saving artifacts
    -------------------------------------
-   > Total cost:     0.000096625961168 ETH
+   > Total cost:     0.000106021060965624 ETH
 
 
 3_rsk_simple_key_management.js
 ==============================
 
-   Deploying 'RSKSimpleKeyManagement'
+   Replacing 'RSKSimpleKeyManagement'
    ----------------------------------
-   > transaction hash:    0x99f9dba7971c8127ca2b17221af7a8b01024867da177992f4e0ef9a8c8e4c83c
-   > Blocks: 1            Seconds: 25
-   > contract address:    0xb5Ba08a948233EAA9d469A92d8883fE93e00A32d
-   > block number:        1327361
-   > block timestamp:     1604842679
+   > transaction hash:    0x1c9108bed5a78f2153fb6b3e6c6e5782cf7ccd7e0a38a6e7df86e3715123de3e
+   > Blocks: 2            Seconds: 65
+   > contract address:    0x7B9039415B0cC81D1BB55fC0A3AfC75E65289D7F
+   > block number:        1331178
+   > block timestamp:     1604971199
    > account:             0x409a039C93028C00A851054767123EBb389625A9
-   > balance:             0.098660003564238688
+   > balance:             0.097696075637221324
    > gas used:            1150783
-   > gas price:           0.065164 gwei
+   > gas price:           0.071500002 gwei
    > value sent:          0 ETH
-   > total cost:          0.000074989623412 ETH
+   > total cost:          0.000082280986801566 ETH
 
 
    > Saving migration to chain.
    > Saving artifacts
    -------------------------------------
-   > Total cost:     0.000074989623412 ETH
+   > Total cost:     0.000082280986801566 ETH
 
 
 4_rsk_whitelabeled_key_management.js
 ====================================
 
-   Deploying 'RSKWhiteLabeledKeyManagement'
+   Replacing 'RSKWhiteLabeledKeyManagement'
    ----------------------------------------
-   > transaction hash:    0xd70c6e94a60c66e47d2f4b46014cde9f9a64b667e6390ce8fb9a4ec40d78b072
-   > Blocks: 2            Seconds: 65
-   > contract address:    0xd2781E6174b0BD46e6F6768d8a20ec74E646AA9e
-   > block number:        1327364
-   > block timestamp:     1604842826
+   > transaction hash:    0xaf3f3516edf39ecab6c1534f9cecb0f1358176366da76afe958088e63eca6b34
+   > Blocks: 1            Seconds: 81
+   > contract address:    0x91c4E41C6F373F06d5E0D7D6eb80293C72907F93
+   > block number:        1331181
+   > block timestamp:     1604971328
    > account:             0x409a039C93028C00A851054767123EBb389625A9
-   > balance:             0.098536444539902688
+   > balance:             0.097560502767429076
    > gas used:            1869101
-   > gas price:           0.065164 gwei
+   > gas price:           0.071500002 gwei
    > value sent:          0 ETH
-   > total cost:          0.000121798097564 ETH
+   > total cost:          0.000133640725238202 ETH
 
 
    > Saving migration to chain.
    > Saving artifacts
    -------------------------------------
-   > Total cost:     0.000121798097564 ETH
+   > Total cost:     0.000133640725238202 ETH
 
 
 Summary
 =======
 > Total deployments:   4
-> Final cost:          0.00031061756462 ETH
+> Final cost:          0.00034081941703341 ETH
 
 
-truffle(rskTestnet)>
+truffle(testnet)>
