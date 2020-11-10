@@ -2,7 +2,9 @@ Here's how you can deploy your smart contracts to the RSK Testnet.
 
 1) You need to configure the truffle-config.js with the network and provider.
 
-`testnet: {
+```javascript
+testnet: 
+{
       provider: () => new HDWalletProvider({
         mnemonic: {
           phrase: testnetSeedPhrase,
@@ -16,7 +18,8 @@ Here's how you can deploy your smart contracts to the RSK Testnet.
       gasPrice: Math.floor(gasPriceTestnet * TESTNET_GAS_MULT),
       networkCheckTimeout: 1e6,
       timeoutBlocks: 100,
-    }`
+}
+```
 
 2) Get the min gas price. HTTP Post Request to https://public-node.testnet.rsk.co/2.0.1/
  with the json body as {"jsonrpc":"2.0","method":"eth_getBlockByNumber","params":["latest",false],"id":1}
